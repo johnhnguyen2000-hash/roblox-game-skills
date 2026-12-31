@@ -20,4 +20,4 @@ cp -R roblox-animation ~/.claude/skills/
 
 ## Credit
 
-`roblox-animation` comes from SyphoDev's free Roblox AI skills (github.com/SyphoDev-yt/roblox-ai-skills; SyphoDev on YouTube). Its licence is in `roblox-animation/LICENSE.txt`: free to use and share with a link back to SyphoDev, not for sale.
+`roblox-animation` comes from SyphoDev's free Roblox AI skills: https://github.com/SyphoDev-yt/roblox-ai-skills. Source: the SyphoDev YouTube channel, https://www.youtube.com/@SyphoDev. Its licence is in `roblox-animation/LICENSE.txt`: free to use and share with a link back to SyphoDev, not for sale.
